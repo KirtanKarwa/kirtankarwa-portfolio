@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140f1c"/>
+      <stop offset="1" stop-color="#07050a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#c2a4ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c2a4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#ff6b8b" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ff6b8b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c2a4ff"/>
+      <stop offset="1" stop-color="#ff6b8b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glowA)"/>
+  <rect width="1200" height="750" fill="url(#glowB)"/>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+
+    
+    <rect x="140" y="90" width="920" height="540" rx="18" fill="#110d17" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="140" y="90" width="920" height="44" rx="18" fill="#1a1422"/>
+    <rect x="140" y="116" width="920" height="18" fill="#1a1422"/>
+    <circle cx="166" cy="112" r="6" fill="#ff5f57"/>
+    <circle cx="186" cy="112" r="6" fill="#febc2e"/>
+    <circle cx="206" cy="112" r="6" fill="#28c840"/>
+    <text x="600" y="118" font-size="15" fill="#ffffff" fill-opacity="0.45" text-anchor="middle">detector · inference</text>
+    <rect x="190" y="170" width="380" height="400" rx="14" fill="#ffffff" fill-opacity="0.04"/>
+    <g transform="translate(380 370)" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="2.5">
+      <ellipse cx="0" cy="0" rx="105" ry="135"/>
+      <ellipse cx="-38" cy="-25" rx="18" ry="10"/><ellipse cx="38" cy="-25" rx="18" ry="10"/>
+      <path d="M0 -15 L-8 30 L8 30"/><path d="M-35 70 Q0 90 35 70"/>
+    </g>
+    <circle cx="342" cy="345" r="5" fill="#c2a4ff"/><circle cx="418" cy="345" r="5" fill="#c2a4ff"/><circle cx="380" cy="400" r="5" fill="#c2a4ff"/><circle cx="345" cy="440" r="5" fill="#c2a4ff"/><circle cx="415" cy="440" r="5" fill="#c2a4ff"/><circle cx="380" cy="270" r="5" fill="#c2a4ff"/><circle cx="290" cy="370" r="5" fill="#c2a4ff"/><circle cx="470" cy="370" r="5" fill="#c2a4ff"/>
+    <g stroke="#ff6b8b" stroke-width="3" fill="none">
+      <path d="M250 210 h-30 v30 M510 210 h30 v30 M250 530 h-30 v-30 M510 530 h30 v-30"/>
+    </g>
+    <line x1="220" y1="330" x2="540" y2="330" stroke="#ff6b8b" stroke-opacity="0.8" stroke-width="2"/>
+    <text x="630" y="210" font-size="18" fill="#fff" fill-opacity="0.6">PREDICTION</text>
+    <text x="630" y="280" font-size="54" font-weight="700" fill="#ff6b8b">FAKE</text>
+    <text x="630" y="320" font-size="20" fill="#fff" fill-opacity="0.7">Confidence 94.7%</text>
+    
+    <text x="630" y="390" font-size="16" fill="#fff" fill-opacity="0.55">Face swap</text>
+    <rect x="800" y="380" width="210" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="800" y="380" width="193.20000000000002" height="10" rx="5" fill="#ff6b8b" fill-opacity="0.9"/>
+    <text x="630" y="438" font-size="16" fill="#fff" fill-opacity="0.55">Blend artifacts</text>
+    <rect x="800" y="428" width="210" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="800" y="428" width="170.10000000000002" height="10" rx="5" fill="#ff6b8b" fill-opacity="0.9"/>
+    <text x="630" y="486" font-size="16" fill="#fff" fill-opacity="0.55">Temporal noise</text>
+    <rect x="800" y="476" width="210" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="800" y="476" width="132.3" height="10" rx="5" fill="#c2a4ff" fill-opacity="0.9"/>
+    <text x="630" y="534" font-size="16" fill="#fff" fill-opacity="0.55">Lighting</text>
+    <rect x="800" y="524" width="210" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="800" y="524" width="79.8" height="10" rx="5" fill="#c2a4ff" fill-opacity="0.9"/>
+    <text x="60" y="700" font-size="22" fill="#ffffff" fill-opacity="0.55" letter-spacing="4">DEEPFAKE DETECTOR</text>
+  </g>
+</svg>

@@ -90,7 +90,7 @@ export const config = {
             category: "Engineering Software / Product",
             type: "Professional Work",
             technologies: "JavaScript, HTML5, CSS3, Engineering Math, Web UI",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/mep-calculator.svg",
             description: "An engineering software product designed to make MEP (Mechanical, Electrical, Plumbing) calculations and engineering workflows faster, more accurate, and intuitive.",
             link: "https://github.com/KirtanKarwa"
         },
@@ -101,7 +101,7 @@ export const config = {
             category: "3D / WebGL / React",
             type: "Open Source",
             technologies: "React, TypeScript, Three.js, GSAP, WebGL, Vite",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/3d-portfolio.svg",
             description: "A high-performance 3D interactive portfolio featuring a rendered 3D character, GSAP scroll transitions, smooth WebGL canvas shaders, and glassmorphism UI.",
             link: "https://github.com/KirtanKarwa/Portfolio"
         },
@@ -112,7 +112,7 @@ export const config = {
             category: "AI / Machine Learning",
             type: "Open Source",
             technologies: "Python, PyTorch, OpenCV, Computer Vision, Deep Learning",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/deepfake-detector.svg",
             description: "An AI-powered computer vision application built with Python to detect manipulated visual media and deepfakes using deep neural networks.",
             link: "https://github.com/KirtanKarwa/Deepfake-Detector"
         },
@@ -123,7 +123,7 @@ export const config = {
             category: "Web Development / UI/UX",
             type: "Professional Work",
             technologies: "React, TypeScript, Modern UI/UX, Web Architecture",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/tarv.svg",
             description: "A modern web product platform featuring responsive frontend architecture, intuitive UI/UX design, and web-based engineering tools.",
             link: "https://github.com/KirtanKarwa"
         },
@@ -134,7 +134,7 @@ export const config = {
             category: "Financial Tech / Data",
             type: "Open Source",
             technologies: "TypeScript, Node.js, Financial Algorithms, Data Systems",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/algorithmic-trading.svg",
             description: "A data-driven automated algorithmic trading engine built with TypeScript to evaluate market models and execute programmatic strategies.",
             link: "https://github.com/KirtanKarwa/Algorithmic-Trading"
         },
@@ -145,7 +145,7 @@ export const config = {
             category: "Full Stack Web",
             type: "Open Source",
             technologies: "JavaScript, Web Applications, REST APIs, Product Design",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/agriwork-connect.svg",
             description: "A web application built with JavaScript to solve real-world agricultural and labor connection challenges through digital software.",
             link: "https://github.com/KirtanKarwa/Agriwork-Connect"
         },
@@ -156,7 +156,7 @@ export const config = {
             category: "Engineering Automation",
             type: "Professional Work",
             technologies: "C#, .NET, Revit API, Excel VSTO, Python, HVAC Calculations",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/revit-hvac-automation.svg",
             description: "A suite of custom C# Revit API add-ins and Excel VSTO tools built to automate MEP/HVAC calculations and BIM workflows at scale.",
             link: "https://github.com/KirtanKarwa"
         },
@@ -167,7 +167,7 @@ export const config = {
             category: "React / Frontend",
             type: "Open Source",
             technologies: "React, JavaScript, State Management, CSS3",
-            image: "/images/placeholder.webp",
+            image: "/images/projects/focusflow.svg",
             description: "A sleek productivity and workflow management web application built with React, featuring state management and micro-interactions.",
             link: "https://github.com/KirtanKarwa/FocusFlow"
         }

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140f1c"/>
+      <stop offset="1" stop-color="#07050a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#c2a4ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c2a4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#6be3c8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#6be3c8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c2a4ff"/>
+      <stop offset="1" stop-color="#6be3c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glowA)"/>
+  <rect width="1200" height="750" fill="url(#glowB)"/>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+
+    
+    <rect x="140" y="90" width="920" height="540" rx="18" fill="#110d17" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="140" y="90" width="920" height="44" rx="18" fill="#1a1422"/>
+    <rect x="140" y="116" width="920" height="18" fill="#1a1422"/>
+    <circle cx="166" cy="112" r="6" fill="#ff5f57"/>
+    <circle cx="186" cy="112" r="6" fill="#febc2e"/>
+    <circle cx="206" cy="112" r="6" fill="#28c840"/>
+    <text x="600" y="118" font-size="15" fill="#ffffff" fill-opacity="0.45" text-anchor="middle">tarv</text>
+    <rect x="140" y="134" width="200" height="496" fill="#ffffff" fill-opacity="0.03"/>
+    <text x="175" y="190" font-size="30" font-weight="700" fill="url(#acc)">tarv</text>
+    <rect x="170" y="225" width="140" height="34" rx="8" fill="#c2a4ff" fill-opacity="0.2"/><rect x="186" y="236" width="90" height="12" rx="6" fill="#ffffff" fill-opacity="0.8"/><rect x="170" y="275" width="140" height="34" rx="8" fill="#fff" fill-opacity="0"/><rect x="186" y="286" width="70" height="12" rx="6" fill="#ffffff" fill-opacity="0.25"/><rect x="170" y="325" width="140" height="34" rx="8" fill="#fff" fill-opacity="0"/><rect x="186" y="336" width="100" height="12" rx="6" fill="#ffffff" fill-opacity="0.25"/><rect x="170" y="375" width="140" height="34" rx="8" fill="#fff" fill-opacity="0"/><rect x="186" y="386" width="60" height="12" rx="6" fill="#ffffff" fill-opacity="0.25"/><rect x="170" y="425" width="140" height="34" rx="8" fill="#fff" fill-opacity="0"/><rect x="186" y="436" width="80" height="12" rx="6" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="380" y="170" width="200" height="120" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="400" y="192" width="80" height="10" rx="5" fill="#ffffff" fill-opacity="0.3"/><text x="400" y="260" font-size="38" font-weight="700" fill="#fff">128</text><rect x="600" y="170" width="200" height="120" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="620" y="192" width="80" height="10" rx="5" fill="#ffffff" fill-opacity="0.3"/><text x="620" y="260" font-size="38" font-weight="700" fill="#fff">42</text><rect x="820" y="170" width="200" height="120" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="840" y="192" width="80" height="10" rx="5" fill="#ffffff" fill-opacity="0.3"/><text x="840" y="260" font-size="38" font-weight="700" fill="#fff">9.6k</text>
+    <rect x="380" y="315" width="640" height="275" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <path d="M410 540 C480 520 520 430 590 450 S700 380 760 400 S880 340 990 360 L990 570 L410 570 Z" fill="url(#acc)" fill-opacity="0.15"/>
+    <path d="M410 540 C480 520 520 430 590 450 S700 380 760 400 S880 340 990 360" fill="none" stroke="url(#acc)" stroke-width="4"/>
+    <text x="60" y="700" font-size="22" fill="#ffffff" fill-opacity="0.55" letter-spacing="4">TARV</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140f1c"/>
+      <stop offset="1" stop-color="#07050a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#c2a4ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c2a4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#5ec8ff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#5ec8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c2a4ff"/>
+      <stop offset="1" stop-color="#5ec8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glowA)"/>
+  <rect width="1200" height="750" fill="url(#glowB)"/>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+
+    
+    <rect x="140" y="90" width="920" height="540" rx="18" fill="#110d17" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="140" y="90" width="920" height="44" rx="18" fill="#1a1422"/>
+    <rect x="140" y="116" width="920" height="18" fill="#1a1422"/>
+    <circle cx="166" cy="112" r="6" fill="#ff5f57"/>
+    <circle cx="186" cy="112" r="6" fill="#febc2e"/>
+    <circle cx="206" cy="112" r="6" fill="#28c840"/>
+    <text x="600" y="118" font-size="15" fill="#ffffff" fill-opacity="0.45" text-anchor="middle">mep-calculator</text>
+    <text x="190" y="190" font-size="30" font-weight="700" fill="#fff">Duct Sizing</text>
+    
+    <text x="190" y="250" font-size="17" fill="#fff" fill-opacity="0.5">Airflow</text>
+    <rect x="190" y="262" width="330" height="38" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="206" y="287" font-size="17" fill="#fff">2,400 CFM</text>
+    <text x="190" y="320" font-size="17" fill="#fff" fill-opacity="0.5">Velocity</text>
+    <rect x="190" y="332" width="330" height="38" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="206" y="357" font-size="17" fill="#fff">1,200 FPM</text>
+    <text x="190" y="390" font-size="17" fill="#fff" fill-opacity="0.5">Friction</text>
+    <rect x="190" y="402" width="330" height="38" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="206" y="427" font-size="17" fill="#fff">0.08 in/100ft</text>
+    <text x="190" y="460" font-size="17" fill="#fff" fill-opacity="0.5">Shape</text>
+    <rect x="190" y="472" width="330" height="38" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="206" y="497" font-size="17" fill="#fff">Rectangular</text>
+    <rect x="580" y="160" width="430" height="420" rx="16" fill="url(#acc)" fill-opacity="0.12" stroke="#c2a4ff" stroke-opacity="0.4"/>
+    <text x="610" y="210" font-size="18" fill="#fff" fill-opacity="0.6">RESULT</text>
+    <text x="610" y="285" font-size="64" font-weight="700" fill="url(#acc)">24 × 14"</text>
+    <text x="610" y="325" font-size="18" fill="#fff" fill-opacity="0.6">Equivalent Ø 19.8"</text>
+    <rect x="610" y="380" width="370" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="610" y="380" width="300" height="10" rx="5" fill="#c2a4ff" fill-opacity="0.9"/><rect x="610" y="424" width="370" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="610" y="424" width="220" height="10" rx="5" fill="#5ec8ff" fill-opacity="0.9"/><rect x="610" y="468" width="370" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="610" y="468" width="340" height="10" rx="5" fill="#c2a4ff" fill-opacity="0.9"/><rect x="610" y="512" width="370" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/><rect x="610" y="512" width="160" height="10" rx="5" fill="#5ec8ff" fill-opacity="0.9"/>
+    <text x="60" y="700" font-size="22" fill="#ffffff" fill-opacity="0.55" letter-spacing="4">MEP CALCULATOR</text>
+  </g>
+</svg>
